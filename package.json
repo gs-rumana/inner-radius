@@ -1,0 +1,83 @@
+{
+  "name": "inner-radius",
+  "version": "0.1.0",
+  "description": "Framework-agnostic concentric inner border-radius: max(0, parentRadius - parentPadding). Core + React, Vue, and CSS helpers.",
+  "keywords": [
+    "border-radius",
+    "inner-radius",
+    "concentric",
+    "design-system",
+    "react",
+    "vue",
+    "css"
+  ],
+  "license": "MIT",
+  "author": "gs-rumana <gursahb7@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gs-rumana/inner-radius.git"
+  },
+  "homepage": "https://github.com/gs-rumana/inner-radius#readme",
+  "bugs": {
+    "url": "https://github.com/gs-rumana/inner-radius/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/vue.js",
+      "require": "./dist/vue.cjs"
+    },
+    "./css": {
+      "types": "./dist/css.d.ts",
+      "import": "./dist/css.js",
+      "require": "./dist/css.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "vue": ">=3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "react": "^18.3.1",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0",
+    "vue": "^3.4.0"
+  }
+}
